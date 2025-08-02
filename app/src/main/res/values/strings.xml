@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="edt_weight">"Enter your weight"</string>
+    <string name="edt_height">"Enter your Height"</string>
+    <string name="btn_calculate">"Calculate"</string>
+    <string name="tv_result">"Result"</string>
+
+
+</resources>
